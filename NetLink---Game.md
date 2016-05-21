@@ -14,7 +14,7 @@ Dem Spieler soll schrittweise der Aufbau und die Skalierung eines Rechenzentrums
   * server / netzwerk admins
   * server verwaltung
 * Servermanagement:
-  * Hardwareeinkauf (Racks / CPU / RAM / HDD / SDD / Fusion IO)
+  * Hardwareeinkauf (Racks / CPU / RAM / HDD / SDD)
   * Notstromaggregate?
   * Batterie/Notstromaggregate (fallback)?
   * Netzwerk (10Mb / 100Mb / 1Gb / 10Gb)

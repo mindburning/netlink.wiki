@@ -35,3 +35,5 @@ Dem Spieler soll schrittweise der Aufbau und die Skalierung eines Rechenzentrums
   * Abwehr / Verteidigung / Firewall (special "packet invader" als minigame)
   * Gegenangrff
   * Strom
+* Concept
+  * [UI Concept](UI-Concept)
